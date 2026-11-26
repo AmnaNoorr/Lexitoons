@@ -1,0 +1,31 @@
+{
+  "letter": "haay",
+  "source_svg": "haay.svg",
+  "viewBox": [
+    0.0,
+    0.0,
+    36.0,
+    53.0
+  ],
+  "coordinate_space": "normalized_viewBox_0_to_1",
+  "route_rule": "body first; remaining components ordered right-to-left",
+  "review_required": true,
+  "review_notes": [
+    "Auto-generated geometric centerline; confirm it matches the intended Urdu writing route.",
+    "Confirm the main body start/end direction and each secondary mark's identity/order.",
+    "Component 1 has no clear endpoints; guide is only a centroid marker."
+  ],
+  "strokes": [
+    {
+      "id": "body",
+      "kind": "needs_manual_path",
+      "points": [
+        [
+          0.484321,
+          0.555556
+        ]
+      ],
+      "order": 1
+    }
+  ]
+}
