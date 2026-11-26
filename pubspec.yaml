@@ -18,9 +18,49 @@ dependencies:
   speech_to_text: ^7.0.0
   permission_handler: ^11.0.0
   audioplayers: ^6.0.0
+  flutter_svg: ^2.0.10
 
 flutter:
   uses-material-design: true
   assets:
     - assets/images/
     - assets/audio/
+    - dataset/urdu/family_of_aain/aain/
+    - dataset/urdu/family_of_aain/gaain/
+    - dataset/urdu/family_of_bay/bay/
+    - dataset/urdu/family_of_bay/pay/
+    - dataset/urdu/family_of_bay/say/
+    - dataset/urdu/family_of_bay/tay/
+    - dataset/urdu/family_of_bay/ttay/
+    - dataset/urdu/family_of_daal/daal/
+    - dataset/urdu/family_of_daal/ddal/
+    - dataset/urdu/family_of_daal/zaal/
+    - dataset/urdu/family_of_faay/faay/
+    - dataset/urdu/family_of_faay/qaaf/
+    - dataset/urdu/family_of_jeem/chay/
+    - dataset/urdu/family_of_jeem/hay/
+    - dataset/urdu/family_of_jeem/jeem/
+    - dataset/urdu/family_of_jeem/khay/
+    - dataset/urdu/family_of_kaaf/gaaf/
+    - dataset/urdu/family_of_kaaf/kaaf/
+    - dataset/urdu/family_of_ray/ray/
+    - dataset/urdu/family_of_ray/rray/
+    - dataset/urdu/family_of_ray/ssay/
+    - dataset/urdu/family_of_ray/zaay/
+    - dataset/urdu/family_of_seen/seen/
+    - dataset/urdu/family_of_seen/sheen/
+    - dataset/urdu/family_of_suad/suad/
+    - dataset/urdu/family_of_suad/zuad/
+    - dataset/urdu/family_of_tuaay/tuaay/
+    - dataset/urdu/family_of_tuaay/zuaay/
+    - dataset/urdu/remaining_letters/haay/
+    - dataset/urdu/remaining_letters/hamza/
+    - dataset/urdu/remaining_letters/laam/
+    - dataset/urdu/remaining_letters/meem/
+    - dataset/urdu/remaining_letters/noon/
+    - dataset/urdu/remaining_letters/noon_guna/
+    - dataset/urdu/vowels/Alif/
+    - dataset/urdu/vowels/alif_mada/
+    - dataset/urdu/vowels/bari_yay/
+    - dataset/urdu/vowels/choti_yay/
+    - dataset/urdu/vowels/wow/
