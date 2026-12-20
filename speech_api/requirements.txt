@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pymongo
+dnspython
+transformers
+torch
+librosa
+soundfile
+numpy
