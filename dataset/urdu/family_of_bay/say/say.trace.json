@@ -8,18 +8,19 @@
     112.0
   ],
   "coordinate_space": "normalized_viewBox_0_to_1",
-  "route_rule": "body first; remaining components ordered right-to-left",
+  "route_rule": "body first; marks right to left",
   "review_required": true,
   "review_notes": [
-    "Auto-generated geometric centerline; confirm it matches the intended Urdu writing route.",
-    "Confirm the main body start/end direction and each secondary mark's identity/order.",
-    "Component 1 skeleton branches; only its longest endpoint path was kept.",
-    "Component 2 skeleton branches; only its longest endpoint path was kept."
+    "Review body direction and dot order.",
+    "Automatic geometry cannot determine handwriting intent.",
+    "Body contains branches. Review the rounded head and route.",
+    "Detected 2 touching dot candidates. Confirm the count."
   ],
   "strokes": [
     {
       "id": "body",
       "kind": "centerline_candidate",
+      "order": 1,
       "points": [
         [
           0.978841,
@@ -821,190 +822,40 @@
           0.023919,
           0.625698
         ]
-      ],
-      "order": 1
+      ]
     },
     {
       "id": "mark-1",
-      "kind": "mark_candidate",
+      "kind": "dot_candidate",
+      "order": 2,
       "points": [
         [
           0.583257,
-          0.234637
-        ],
-        [
-          0.584177,
-          0.241341
-        ],
-        [
-          0.584177,
-          0.248045
-        ],
-        [
-          0.585097,
-          0.254749
-        ],
-        [
-          0.585097,
-          0.261453
-        ],
-        [
-          0.581417,
-          0.267039
-        ],
-        [
-          0.574977,
-          0.269274
-        ],
-        [
-          0.568537,
-          0.269274
-        ],
-        [
-          0.562098,
-          0.270391
-        ],
-        [
-          0.555658,
-          0.270391
-        ],
-        [
-          0.549218,
-          0.271508
-        ],
-        [
-          0.542778,
-          0.271508
-        ],
-        [
-          0.536339,
-          0.273743
-        ],
-        [
-          0.529899,
-          0.275978
-        ],
-        [
-          0.523459,
-          0.275978
-        ],
-        [
-          0.517019,
-          0.275978
-        ],
-        [
-          0.51058,
-          0.275978
-        ],
-        [
-          0.50414,
-          0.275978
-        ],
-        [
-          0.4977,
-          0.275978
-        ],
-        [
-          0.49126,
-          0.275978
-        ],
-        [
-          0.484821,
-          0.27933
-        ],
-        [
-          0.478381,
-          0.281564
-        ],
-        [
-          0.471941,
-          0.281564
-        ],
-        [
-          0.465501,
-          0.281564
-        ],
-        [
-          0.459062,
-          0.281564
-        ],
-        [
-          0.452622,
-          0.281564
-        ],
-        [
-          0.446182,
-          0.283799
-        ],
-        [
-          0.441582,
-          0.289385
-        ],
-        [
-          0.435143,
-          0.29162
-        ],
-        [
-          0.428703,
-          0.29162
-        ],
-        [
-          0.422263,
-          0.292737
-        ],
-        [
-          0.415823,
-          0.292737
-        ],
-        [
-          0.409384,
-          0.293855
-        ],
-        [
-          0.402944,
-          0.293855
-        ],
-        [
-          0.396504,
-          0.294972
-        ],
-        [
-          0.390064,
-          0.294972
-        ],
-        [
-          0.383625,
-          0.296089
-        ],
-        [
-          0.377185,
-          0.297207
-        ],
-        [
-          0.370745,
-          0.298324
-        ],
-        [
-          0.364305,
-          0.299441
-        ],
-        [
-          0.360626,
-          0.299441
+          0.265922
         ]
-      ],
-      "order": 2
+      ]
     },
     {
       "id": "mark-2",
       "kind": "dot_candidate",
+      "order": 3,
       "points": [
         [
           0.50506,
           0.093855
         ]
-      ],
-      "order": 3
+      ]
+    },
+    {
+      "id": "mark-3",
+      "kind": "dot_candidate",
+      "order": 4,
+      "points": [
+        [
+          0.440662,
+          0.287151
+        ]
+      ]
     }
   ]
 }

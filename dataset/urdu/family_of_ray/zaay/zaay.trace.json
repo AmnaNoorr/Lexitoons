@@ -8,17 +8,18 @@
     100.0
   ],
   "coordinate_space": "normalized_viewBox_0_to_1",
-  "route_rule": "body first; remaining components ordered right-to-left",
+  "route_rule": "body first; marks right to left",
   "review_required": true,
   "review_notes": [
-    "Auto-generated geometric centerline; confirm it matches the intended Urdu writing route.",
-    "Confirm the main body start/end direction and each secondary mark's identity/order.",
-    "Component 1 skeleton branches; only its longest endpoint path was kept."
+    "Review body direction and dot order.",
+    "Automatic geometry cannot determine handwriting intent.",
+    "Body contains branches. Review the rounded head and route."
   ],
   "strokes": [
     {
       "id": "body",
       "kind": "centerline_candidate",
+      "order": 1,
       "points": [
         [
           0.88121,
@@ -644,12 +645,12 @@
           0.015119,
           0.984981
         ]
-      ],
-      "order": 1
+      ]
     },
     {
       "id": "mark-1",
       "kind": "mark_candidate",
+      "order": 2,
       "points": [
         [
           0.831533,
@@ -779,8 +780,7 @@
           0.632829,
           0.126408
         ]
-      ],
-      "order": 2
+      ]
     }
   ]
 }
